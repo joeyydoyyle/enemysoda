@@ -1,0 +1,15 @@
+/* Reveal segment: an irregularly-masked area where a separate video clip
+   appears, plays, and disappears on cue with the main player's timecode.
+   Positioning is a placeholder — move this wherever it fits the layout. */
+#reveal-container {
+  position: absolute;
+  top: 300px;
+  left: calc(50% + 360px);
+  width: 280px;
+  height: 280px;
+  pointer-events: none; /* purely visual, not interactive */
+}
+
+#reveal-container canvas {
+  display: block;
+}

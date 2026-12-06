@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Introjections</title>
+    <link rel="stylesheet" href="styles.css" />
     <style>
       body {
         margin: 0;
@@ -55,7 +56,7 @@
   <body>
     <div class="video-container">
       <video id="player" width="640">
-        <source src="" type="video/mp4" />
+        <source src="videos/TUNA.mp4" type="video/mp4" />
       </video>
       <div class="controls">
         <button id="btn-play">PLAY</button>
@@ -63,6 +64,11 @@
         <button id="btn-rewatch">REWATCH</button>
       </div>
     </div>
+
+    <!-- Segment where a separate video clip is revealed via a masked p5.js
+         canvas, cued to the main player's timecode (see script.js). -->
+    <div id="reveal-container"></div>
+
     <script>
       const video = document.getElementById("player");
       document.getElementById("btn-play").addEventListener("click", () => video.play());
@@ -72,5 +78,8 @@
         video.play();
       });
     </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.9.4/lib/p5.min.js"></script>
+    <script defer src="script.js"></script>
   </body>
 </html>
